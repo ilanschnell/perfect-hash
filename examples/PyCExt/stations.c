@@ -36,6 +36,8 @@ static PyObject *module_locator(PyObject *module, PyObject *obj)
         return NULL;
     }
     callsign = PyUnicode_AsUTF8(obj);
+    if (callsign == NULL)
+        return NULL;
     index = get_index(callsign);
     if (index < 0) {
         PyErr_SetString(PyExc_KeyError, callsign);
