@@ -55,7 +55,7 @@ from io import StringIO
 from os.path import basename, dirname, join
 
 
-__version__ = "0.6.1"
+__version__ = "0.6.2"
 
 anum_chars = string.ascii_letters + string.digits
 verbose = False
