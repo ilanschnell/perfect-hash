@@ -1,4 +1,4 @@
-2026-XX-XX  0.6.1:
+2026-12-02  0.6.1:
 ------------------
   * improve CLI error handling
   * derive the default output filename from the template basename
